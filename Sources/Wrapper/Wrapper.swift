@@ -1,1 +1,1 @@
-@_exported import zy_banbif_bio_lib_ios_spm
+@_exported import zy_banbif_bio_lib_ios
