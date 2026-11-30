@@ -31,7 +31,7 @@ let package = Package(
         // Librería Facial Banbif
         .package(
             url: "https://github.com/ZY-BANBIF/zy_lib_face_ios_spm_banbif.git",
-            from: "1.0.6"
+            from: "1.0.7"
         ),
 
         // Librería Facial PDV Idemia
@@ -43,7 +43,7 @@ let package = Package(
         // Librería OCR Banbif
         .package(
             url: "https://github.com/ZY-BANBIF/zy_lib_regula_ocr_ios_spm_banbif.git",
-            from: "1.0.2"
+            from: "1.0.3"
         ),
 
         // JWT Decode
@@ -69,8 +69,8 @@ let package = Package(
         // XCFramework BIO alojado en Artifactory
         .binaryTarget(
             name: "zy_banbif_bio_lib_ios",
-            url: "https://repo.zytrust.com/artifactory/zy-mobile-maven/spm/banbif/biolib/1.0.7/zy_banbif_bio_lib_ios.xcframework.zip",
-            checksum: "b4500da490aff8418ea3dece37c92ba893092f7a3fdd537686249de6f6411c88"
+            url: "https://repo.zytrust.com/artifactory/zy-mobile-maven/spm/banbif/biolib/1.0.10/zy_banbif_bio_lib_ios.xcframework.zip",
+            checksum: "af1d28c207980b14ea80e5ddd7ae3fdd58d69ef10f5a394ea70038e0471b98d9"
         ),
 
         // Target intermediario
