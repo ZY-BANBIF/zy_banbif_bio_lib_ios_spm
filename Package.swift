@@ -15,6 +15,7 @@ let package = Package(
         .library(
             name: "zy_banbif_bio_lib_ios_spm",
             targets: [
+                "zy_banbif_bio_lib_ios",
                 "zy_banbif_bio_lib_ios_spm_wrapper"
             ]
         )
@@ -76,7 +77,6 @@ let package = Package(
         .target(
             name: "zy_banbif_bio_lib_ios_spm_wrapper",
             dependencies: [
-                "zy_banbif_bio_lib_ios",
                 .product(
                     name: "zy_banbif_lib_ui_ios_spm",
                     package: "zy_banbif_lib_ui_ios_spm"
